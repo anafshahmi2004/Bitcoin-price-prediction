@@ -1,0 +1,20 @@
+{
+  "model_name": "SVC (poly)",
+  "feature_order": [
+    "open-close",
+    "low-high",
+    "is_quarter_end"
+  ],
+  "target": "1 = next-day Close is higher than today, 0 = not higher",
+  "test_metrics": {
+    "Accuracy": 0.5479,
+    "Precision": 0.5513,
+    "Recall": 0.9598,
+    "Specificity": 0.0437,
+    "F1 Score": 0.7003,
+    "Balanced Accuracy": 0.5018,
+    "ROC-AUC": 0.5288,
+    "Log Loss": 0.6886,
+    "MCC": 0.0088
+  }
+}
